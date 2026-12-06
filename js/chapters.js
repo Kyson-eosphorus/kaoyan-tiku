@@ -619,10 +619,18 @@
       });
     }
 
-    // 27模拟卷（肖秀荣八套卷 / 徐涛 / 腿姐 / 米鹏 / 新东方 / 余峰）
+    // 27模拟卷（肖秀荣八套卷 / 肖秀荣四套卷 / 徐涛三套卷 / 腿姐冲刺预测4套卷 / 徐涛十套卷 / 腿姐 / 米鹏 / 新东方 / 余峰）
     appendPoliticsMockChapters(
       typeof window !== 'undefined' ? window.POLITICS_XIAO8_DATA : null,
       2100
+    );
+    appendPoliticsMockChapters(
+      typeof window !== 'undefined' ? window.POLITICS_XIAO4_XU3_DATA : null,
+      2200
+    );
+    appendPoliticsMockChapters(
+      typeof window !== 'undefined' ? window.POLITICS_TUIJIE4_DATA : null,
+      2300
     );
     appendPoliticsMockChapters(
       typeof window !== 'undefined' ? window.POLITICS_MOCKS_DATA : null,
@@ -765,7 +773,7 @@
     SUBJECTS.push({
       id: 'politics',
       name: '考研政治',
-      desc: '27肖1000 · 历年真题 · 27模拟卷（含肖八） · 肖秀荣时政190题 · 一页纸背诵 智能题库',
+      desc: '27肖1000 · 历年真题 · 27模拟卷（含肖四/肖八/徐三/腿四） · 肖秀荣时政190题 · 一页纸背诵 智能题库',
       storageSuffix: 'pol',
       analyticsGroup: 'politics',
       initChapterId: POLITICS_CHAPTERS.length > 0 ? POLITICS_CHAPTERS[0].id : '',
@@ -781,7 +789,7 @@
       subjOrder: [
         '马原', '毛中特', '新思想', '史纲', '思修',
         '历年真题',
-        '肖秀荣八套卷', '徐涛十套卷', '腿姐八套卷', '米鹏六套卷', '新东方五套卷', '余峰六套卷',
+        '肖秀荣八套卷', '肖秀荣四套卷', '徐涛三套卷', '腿姐冲刺预测4套卷', '徐涛十套卷', '腿姐八套卷', '米鹏六套卷', '新东方五套卷', '余峰六套卷',
         '肖秀荣时政190题',
         '知识点', '关联题目'
       ],

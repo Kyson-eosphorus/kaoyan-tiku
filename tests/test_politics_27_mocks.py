@@ -70,7 +70,7 @@ def test_politics_27_mocks():
         total_chapters = page.evaluate("() => window.POLITICS_CHAPTERS ? window.POLITICS_CHAPTERS.length : 0")
         mock_chapters = page.evaluate("() => window.POLITICS_CHAPTERS ? window.POLITICS_CHAPTERS.filter(c => c.wb === '27模拟卷').length : 0")
         print(f"   页面已加载政治章节数: 总计 {total_chapters} (其中 27模拟卷 {mock_chapters} 套)")
-        assert mock_chapters == 38, f"Expected 38 mock chapters (30 + 8 Xiao8), found {mock_chapters}"
+        assert mock_chapters == 49, f"Expected 49 mock chapters (30 + 8 Xiao8 + 4 Xiao4 + 3 Xu3 + 4 Tuijie4), found {mock_chapters}"
 
         # 1. 点击书籍下拉打开书籍面板
         page.click("#trigWb")
@@ -90,7 +90,7 @@ def test_politics_27_mocks():
         page.wait_for_timeout(300)
         subjs = page.locator("#panelSubj .title-option").all_text_contents()
         print(f"   名师分类列表: {subjs}")
-        expected_series = ['肖秀荣八套卷', '徐涛十套卷', '腿姐八套卷', '米鹏六套卷', '新东方五套卷', '余峰六套卷']
+        expected_series = ['肖秀荣八套卷', '肖秀荣四套卷', '徐涛三套卷', '腿姐冲刺预测4套卷', '徐涛十套卷', '腿姐八套卷', '米鹏六套卷', '新东方五套卷', '余峰六套卷']
         for s in expected_series:
             assert s in subjs, f"Series {s} not found in panelSubj: {subjs}"
 
